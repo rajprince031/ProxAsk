@@ -71,7 +71,7 @@ const AdminLayout = ({ children, activeSection = 'overview', onSelectSection }) 
                 <Shield size={16} />
               </div>
               <div className="px-admin-header__titles">
-                <span className="px-admin-header__name">ProxAsk</span>
+                <span className="px-admin-header__name">ConfessO</span>
                 <span className="px-admin-header__tag font-mono">ADMIN CONSOLE</span>
               </div>
             </Link>

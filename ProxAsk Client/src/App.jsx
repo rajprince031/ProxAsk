@@ -78,7 +78,7 @@ const PublicRoute = () => {
   if (loading) {
     return (
       <div className="px-app-loading">
-        <LoadingSpinner size="large" message="Starting ProxAsk..." />
+        <LoadingSpinner size="large" message="Starting ConfessO..." />
       </div>
     );
   }
@@ -93,7 +93,7 @@ const LandingRoute = () => {
   if (loading) {
     return (
       <div className="px-app-loading">
-        <LoadingSpinner size="large" message="Loading ProxAsk..." />
+        <LoadingSpinner size="large" message="Loading ConfessO..." />
       </div>
     );
   }
@@ -107,13 +107,13 @@ function App() {
   if (loading) {
     return (
       <div className="px-app-loading">
-        <LoadingSpinner size="large" message="Starting ProxAsk..." />
+        <LoadingSpinner size="large" message="Starting ConfessO..." />
       </div>
     );
   }
 
   return (
-    <div className="proxask-app">
+    <div className="confesso-app proxask-app">
       <Routes>
         {/* Landing Page for public visitors, or dashboard if logged in */}
         <Route path="/" element={<LandingRoute />} />

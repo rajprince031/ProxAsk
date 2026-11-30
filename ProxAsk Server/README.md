@@ -1,7 +1,7 @@
 
-# 🟢 Proxask – Social Q&A and Chat Platform
+# 🟢 ConfessO – Anonymous Social Q&A and Confession Platform
 
-**Proxask** is a full-stack social web application that allows users to:
+**ConfessO** is a full-stack social web application that allows users to:
 - Create a profile
 - Receive anonymous questions from any visitor
 - Chat privately with other registered users

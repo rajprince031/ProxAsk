@@ -1,5 +1,5 @@
 // ==========================================================================
-// PROXASK MOCK DATA & HARDCODED TEST ACCOUNTS
+// CONFESSO MOCK DATA & TEST ACCOUNTS
 // Purpose: Enables end-to-end frontend UI/UX testing and exploration when
 // email delivery is unavailable or backend is running offline.
 // ==========================================================================
@@ -10,19 +10,19 @@ export const TEST_ACCOUNTS = [
     label: 'Demo Member',
     badge: 'Standard User',
     username: 'demo_user',
-    email: 'demo@proxask.com',
+    email: 'demo@confesso.com',
     password: 'password123',
     hint: 'demo / password123',
     user: {
       id: 'demo-user-001',
       username: 'demo_user',
-      email: 'demo@proxask.com',
+      email: 'demo@confesso.com',
       firstName: 'Alex',
       lastName: 'Morgan',
-      bio: 'Frontend enthusiast & UI explorer. Testing out the new ProxAsk design system!',
+      bio: 'Frontend enthusiast & UI explorer. Testing out the new ConfessO design system!',
       avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&h=200&fit=crop&crop=faces',
       location: 'San Francisco, CA',
-      website: 'https://proxask.dev',
+      website: 'https://confesso.dev',
       role: 'ROLE_USER',
       roles: ['ROLE_USER'],
       isVerified: true,
@@ -39,19 +39,19 @@ export const TEST_ACCOUNTS = [
     label: 'Platform Admin',
     badge: 'Role Admin',
     username: 'admin',
-    email: 'admin@proxask.com',
+    email: 'admin@confesso.com',
     password: 'adminpassword',
     hint: 'admin / adminpassword',
     user: {
       id: 'admin-user-999',
       username: 'admin',
-      email: 'admin@proxask.com',
+      email: 'admin@confesso.com',
       firstName: 'System',
       lastName: 'Administrator',
-      bio: 'ProxAsk Platform Administrator. Overseeing platform health, security, and user verification.',
+      bio: 'ConfessO Platform Administrator. Overseeing platform health, security, and user verification.',
       avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=faces',
       location: 'Global Operations',
-      website: 'https://proxask.dev/admin',
+      website: 'https://confesso.dev/admin',
       role: 'ROLE_ADMIN',
       roles: ['ROLE_ADMIN', 'ROLE_USER'],
       isVerified: true,
@@ -68,13 +68,13 @@ export const TEST_ACCOUNTS = [
     label: 'Sarah Chen (Creator)',
     badge: 'Verified Creator',
     username: 'sarah_chen',
-    email: 'sarah@proxask.com',
+    email: 'sarah@confesso.com',
     password: 'password123',
     hint: 'sarah / password123',
     user: {
       id: 'creator-user-002',
       username: 'sarah_chen',
-      email: 'sarah@proxask.com',
+      email: 'sarah@confesso.com',
       firstName: 'Sarah',
       lastName: 'Chen',
       bio: 'Design Systems Architect & Staff Engineer. Ask me anything about React 19, Context.dev design, and component architecture!',
@@ -110,7 +110,7 @@ export const MOCK_FEED_QUESTIONS = [
   },
   {
     id: 'mock-q-2',
-    content: 'What is your favorite aspect of ProxAsk compared to traditional social networks?',
+    content: 'What is your favorite aspect of ConfessO compared to traditional social networks?',
     senderUsername: 'sarah_chen',
     isAnonymous: false,
     receiverUsername: 'demo_user',
@@ -145,7 +145,7 @@ export const MOCK_FEED_QUESTIONS = [
   },
   {
     id: 'mock-q-5',
-    content: 'How does ProxAsk protect the privacy of anonymous question senders?',
+    content: 'How does ConfessO protect the privacy of anonymous question senders?',
     senderUsername: null,
     isAnonymous: true,
     receiverUsername: 'admin',
@@ -232,7 +232,7 @@ export const MOCK_NOTIFICATIONS = [
   {
     id: 'notif-4',
     type: 'QUESTION',
-    message: 'Sarah Chen asked you: "What is your favorite aspect of ProxAsk...?"',
+    message: 'Sarah Chen asked you: "What is your favorite aspect of ConfessO...?"',
     targetId: 'mock-q-2',
     read: true,
     createdAt: new Date(Date.now() - 1000 * 60 * 360).toISOString(),
@@ -244,7 +244,7 @@ export const MOCK_ADMIN_USERS = [
   {
     id: 'u-1',
     username: 'admin',
-    email: 'admin@proxask.com',
+    email: 'admin@confesso.com',
     firstName: 'System',
     lastName: 'Administrator',
     role: 'ROLE_ADMIN',
@@ -255,7 +255,7 @@ export const MOCK_ADMIN_USERS = [
   {
     id: 'u-2',
     username: 'sarah_chen',
-    email: 'sarah@proxask.com',
+    email: 'sarah@confesso.com',
     firstName: 'Sarah',
     lastName: 'Chen',
     role: 'ROLE_USER',
@@ -266,7 +266,7 @@ export const MOCK_ADMIN_USERS = [
   {
     id: 'u-3',
     username: 'demo_user',
-    email: 'demo@proxask.com',
+    email: 'demo@confesso.com',
     firstName: 'Alex',
     lastName: 'Morgan',
     role: 'ROLE_USER',

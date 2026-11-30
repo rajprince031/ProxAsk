@@ -33,7 +33,7 @@ const SettingsPage = () => {
   const { user, logout, isAdmin, updateUser } = useAuth();
   const { showSuccess, showError } = useNotifications();
 
-  const savedPrivacy = user?.username ? localStorage.getItem(`proxask_privacy_${user.username}`) : null;
+  const savedPrivacy = user?.username ? (localStorage.getItem(`confesso_privacy_${user.username}`) || localStorage.getItem(`proxask_privacy_${user.username}`)) : null;
   const [isPrivate, setIsPrivate] = useState(savedPrivacy ? JSON.parse(savedPrivacy) : Boolean(user?.isPrivate));
 
   // Change Password Modal State
@@ -155,6 +155,7 @@ const SettingsPage = () => {
           await api.post('/user/make-public');
           setIsPrivate(false);
           if (user?.username) {
+            localStorage.setItem(`confesso_privacy_${user.username}`, JSON.stringify(false));
             localStorage.setItem(`proxask_privacy_${user.username}`, JSON.stringify(false));
           }
           updateUser({ isPrivate: false });
@@ -168,6 +169,7 @@ const SettingsPage = () => {
 
     setIsPrivate(checked);
     if (user?.username) {
+      localStorage.setItem(`confesso_privacy_${user.username}`, JSON.stringify(checked));
       localStorage.setItem(`proxask_privacy_${user.username}`, JSON.stringify(checked));
     }
     updateUser({ isPrivate: checked });
@@ -551,7 +553,7 @@ const SettingsPage = () => {
 
           <div className="px-settings__danger-row">
             <div>
-              <span className="px-settings__danger-title">Sign Out of ProxAsk</span>
+              <span className="px-settings__danger-title">Sign Out of ConfessO</span>
               <p className="px-settings__danger-desc">
                 Your authentication tokens and session will be securely cleared.
               </p>

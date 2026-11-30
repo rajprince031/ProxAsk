@@ -108,7 +108,7 @@ const Profile = () => {
     setIsLoading(true);
 
     // Retrieve cached privacy state if stored
-    const savedPrivacy = localStorage.getItem(`proxask_privacy_${targetIdentifier}`);
+    const savedPrivacy = localStorage.getItem(`confesso_privacy_${targetIdentifier}`) || localStorage.getItem(`proxask_privacy_${targetIdentifier}`);
     const initialPrivacy = savedPrivacy ? JSON.parse(savedPrivacy) : false;
 
     try {
@@ -260,6 +260,7 @@ const Profile = () => {
           await api.post('/user/make-public');
           setIsPrivate(false);
           setProfileUser(prev => ({ ...prev, isPrivate: false }));
+          localStorage.setItem(`confesso_privacy_${targetIdentifier}`, JSON.stringify(false));
           localStorage.setItem(`proxask_privacy_${targetIdentifier}`, JSON.stringify(false));
           if (currentUser) {
             updateUser({ isPrivate: false });
@@ -275,6 +276,7 @@ const Profile = () => {
 
     setIsPrivate(nextVal);
     setProfileUser(prev => ({ ...prev, isPrivate: nextVal }));
+    localStorage.setItem(`confesso_privacy_${targetIdentifier}`, JSON.stringify(nextVal));
     localStorage.setItem(`proxask_privacy_${targetIdentifier}`, JSON.stringify(nextVal));
     if (isOwnProfile && currentUser) {
       updateUser({ isPrivate: nextVal });
@@ -326,6 +328,7 @@ const Profile = () => {
       updateUser(editFormData);
     } finally {
       setIsPrivate(editFormData.isPrivate);
+      localStorage.setItem(`confesso_privacy_${targetIdentifier}`, JSON.stringify(editFormData.isPrivate));
       localStorage.setItem(`proxask_privacy_${targetIdentifier}`, JSON.stringify(editFormData.isPrivate));
       setShowEditModal(false);
       setIsSavingProfile(false);

@@ -36,9 +36,9 @@ public class EmailService {
             MimeMessage message = mailSender.createMimeMessage();
             MimeMessageHelper helper = new MimeMessageHelper(message, "utf-8");
             helper.setTo(to);
-            helper.setSubject("ProxAsk Email Verification");
+            helper.setSubject("ConfessO Email Verification");
             helper.setText(htmlContent, true);
-            helper.setFrom("support@proxask.com");
+            helper.setFrom("support@confesso.com", "ConfessO Support");
             mailSender.send(message);
             log.info("Verification email sent successfully to {}", to);
         } catch (Exception e) {
@@ -49,22 +49,22 @@ public class EmailService {
     public void sendPasswordResetEmail(String to, String name, int otp) {
         try {
             String htmlContent = "<div style='font-family: Arial, sans-serif; max-width: 600px; margin: auto; padding: 24px; border: 1px solid #e1e4e8; border-radius: 8px;'>"
-                    + "<h2 style='color: #0D6731;'>ProxAsk Password Recovery</h2>"
+                    + "<h2 style='color: #0D6731;'>ConfessO Password Recovery</h2>"
                     + "<p>Hello <strong>" + (name != null ? name : "User") + "</strong>,</p>"
-                    + "<p>You recently requested to reset your password for your ProxAsk account. Use the following 6-digit verification code:</p>"
+                    + "<p>You recently requested to reset your password for your ConfessO account. Use the following 6-digit verification code:</p>"
                     + "<div style='background: #f6f8fa; padding: 16px; border-radius: 6px; text-align: center; margin: 20px 0;'>"
                     + "<span style='font-size: 28px; font-weight: bold; letter-spacing: 6px; color: #0D6731;'>" + otp + "</span>"
                     + "</div>"
                     + "<p style='color: #586069; font-size: 13px;'>This code is valid for 10 minutes. If you did not request a password reset, please ignore this email.</p>"
-                    + "<p style='color: #8c959f; font-size: 12px; margin-top: 24px; border-top: 1px solid #eaecef; padding-top: 12px;'>&copy; 2026 ProxAsk. All rights reserved.</p>"
+                    + "<p style='color: #8c959f; font-size: 12px; margin-top: 24px; border-top: 1px solid #eaecef; padding-top: 12px;'>&copy; 2026 ConfessO. All rights reserved.</p>"
                     + "</div>";
 
             MimeMessage message = mailSender.createMimeMessage();
             MimeMessageHelper helper = new MimeMessageHelper(message, "utf-8");
             helper.setTo(to);
-            helper.setSubject("ProxAsk Password Reset Code: " + otp);
+            helper.setSubject("ConfessO Password Reset Code: " + otp);
             helper.setText(htmlContent, true);
-            helper.setFrom("security@proxask.com");
+            helper.setFrom("security@confesso.com", "ConfessO Security");
             mailSender.send(message);
             log.info("Password reset email sent to {}", to);
         } catch (Exception e) {
@@ -75,9 +75,9 @@ public class EmailService {
     public void sendPasswordChangeEmail(String to, String name, int otp) {
         try {
             String htmlContent = "<div style='font-family: Arial, sans-serif; max-width: 600px; margin: auto; padding: 24px; border: 1px solid #e1e4e8; border-radius: 8px;'>"
-                    + "<h2 style='color: #0D6731;'>ProxAsk Security - Change Password</h2>"
+                    + "<h2 style='color: #0D6731;'>ConfessO Security - Change Password</h2>"
                     + "<p>Hello <strong>" + (name != null ? name : "User") + "</strong>,</p>"
-                    + "<p>We received a request to change the password for your ProxAsk account. Please enter the 6-digit confirmation code below:</p>"
+                    + "<p>We received a request to change the password for your ConfessO account. Please enter the 6-digit confirmation code below:</p>"
                     + "<div style='background: #f6f8fa; padding: 16px; border-radius: 6px; text-align: center; margin: 20px 0;'>"
                     + "<span style='font-size: 28px; font-weight: bold; letter-spacing: 6px; color: #0D6731;'>" + otp + "</span>"
                     + "</div>"
@@ -87,9 +87,9 @@ public class EmailService {
             MimeMessage message = mailSender.createMimeMessage();
             MimeMessageHelper helper = new MimeMessageHelper(message, "utf-8");
             helper.setTo(to);
-            helper.setSubject("ProxAsk Change Password OTP: " + otp);
+            helper.setSubject("ConfessO Change Password OTP: " + otp);
             helper.setText(htmlContent, true);
-            helper.setFrom("security@proxask.com");
+            helper.setFrom("security@confesso.com", "ConfessO Security");
             mailSender.send(message);
             log.info("Password change OTP email sent to {}", to);
         } catch (Exception e) {
@@ -100,9 +100,9 @@ public class EmailService {
     public void sendEmailChangeVerificationEmail(String newEmail, String name, int otp) {
         try {
             String htmlContent = "<div style='font-family: Arial, sans-serif; max-width: 600px; margin: auto; padding: 24px; border: 1px solid #e1e4e8; border-radius: 8px;'>"
-                    + "<h2 style='color: #0D6731;'>Confirm Your New ProxAsk Email Address</h2>"
+                    + "<h2 style='color: #0D6731;'>Confirm Your New ConfessO Email Address</h2>"
                     + "<p>Hello <strong>" + (name != null ? name : "User") + "</strong>,</p>"
-                    + "<p>You requested to update your ProxAsk account email to <strong>" + newEmail + "</strong>. To complete this update, enter the confirmation code below:</p>"
+                    + "<p>You requested to update your ConfessO account email to <strong>" + newEmail + "</strong>. To complete this update, enter the confirmation code below:</p>"
                     + "<div style='background: #f6f8fa; padding: 16px; border-radius: 6px; text-align: center; margin: 20px 0;'>"
                     + "<span style='font-size: 28px; font-weight: bold; letter-spacing: 6px; color: #0D6731;'>" + otp + "</span>"
                     + "</div>"
@@ -112,9 +112,9 @@ public class EmailService {
             MimeMessage message = mailSender.createMimeMessage();
             MimeMessageHelper helper = new MimeMessageHelper(message, "utf-8");
             helper.setTo(newEmail);
-            helper.setSubject("ProxAsk Email Change Verification Code: " + otp);
+            helper.setSubject("ConfessO Email Change Verification Code: " + otp);
             helper.setText(htmlContent, true);
-            helper.setFrom("security@proxask.com");
+            helper.setFrom("security@confesso.com", "ConfessO Security");
             mailSender.send(message);
             log.info("Email change verification code sent to new email: {}", newEmail);
         } catch (Exception e) {

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" fill="none">
+  <defs>
+    <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <filter id="logo-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#6366F1" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Left: Monogram Mark (0 to 56) -->
+  <g transform="translate(0, 4)">
+    <rect width="56" height="56" rx="14" fill="#0f172a" />
+    <rect x="1.5" y="1.5" width="53" height="53" rx="12.5" fill="none" stroke="url(#logo-grad)" stroke-width="1.2" stroke-opacity="0.5" />
+    
+    <g filter="url(#logo-shadow)">
+      <path
+        d="M38 20.5 C36 14.5 30 11.5 24 11.5 C16 11.5 10 18 10 27 C10 36 16 42.5 24 42.5 C29 42.5 33 40.5 36 36.5 L31 34 C29 36 26.5 37.5 24 37.5 C19.5 37.5 15.5 33 15.5 27 C15.5 21 19.5 16.5 24 16.5 C27.5 16.5 30.5 18 32.5 22 Z"
+        fill="url(#logo-grad)"
+      />
+      <!-- Speech bubble indicator -->
+      <path d="M36 36.5 L42 44.5 L34.5 41 Z" fill="#10B981" />
+      <!-- Secret whisper / keyhole dot -->
+      <circle cx="34" cy="25" r="4" fill="#10B981" />
+      <circle cx="34" cy="25" r="1.8" fill="#0f172a" />
+    </g>
+  </g>
+
+  <!-- Right: Wordmark Text "ConfessO" -->
+  <text x="68" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Mona Sans', 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.5" fill="currentColor">
+    Confess<tspan fill="url(#accent-grad)">O</tspan>
+  </text>
+</svg>

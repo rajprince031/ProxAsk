@@ -319,7 +319,7 @@ const Dashboard = () => {
           </p>
           <div className="px-dashboard__link-box">
             <span className="px-dashboard__link-text font-mono">
-              proxask.com/profile/{user?.username || 'you'}
+              confesso.com/profile/{user?.username || 'you'}
             </span>
             <button
               type="button"
@@ -387,7 +387,7 @@ const Dashboard = () => {
           </div>
           <div className="px-dashboard__tag-list">
             {[
-              { tag: 'proxask', count: 184 },
+              { tag: 'confesso', count: 184 },
               { tag: 'anonymous', count: 142 },
               { tag: 'tech', count: 96 },
               { tag: 'startups', count: 78 },
@@ -431,7 +431,7 @@ const Dashboard = () => {
         isOpen={showAskModal}
         onClose={() => setShowAskModal(false)}
         title="Ask a Question"
-        subtitle="Submit a question to anyone on ProxAsk"
+        subtitle="Submit a question to anyone on ConfessO"
         footer={
           <>
             <Button variant="ghost" size="sm" onClick={() => setShowAskModal(false)}>

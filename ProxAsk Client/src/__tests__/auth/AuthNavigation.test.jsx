@@ -59,7 +59,7 @@ describe('Auth Navigation — Signup and Login Bidirectional Routing', () => {
 
     // Verify transitioned to Login page cleanly
     await waitFor(() => {
-      expect(screen.getByRole('heading', { name: /sign in to proxask/i })).toBeDefined();
+      expect(screen.getByRole('heading', { name: /sign in to (confesso|proxask)/i })).toBeDefined();
       expect(screen.getByPlaceholderText(/alex_creator|demo_user/i)).toBeDefined();
     });
   });
@@ -68,7 +68,7 @@ describe('Auth Navigation — Signup and Login Bidirectional Routing', () => {
     renderAuthApp('/login');
 
     // Verify on Login page
-    expect(screen.getByRole('heading', { name: /sign in to proxask/i })).toBeDefined();
+    expect(screen.getByRole('heading', { name: /sign in to (confesso|proxask)/i })).toBeDefined();
 
     // Click "Create one now" link
     const createLink = screen.getByRole('link', { name: /create one now/i });

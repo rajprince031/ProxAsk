@@ -11,8 +11,8 @@
 	<groupId>com.proxask</groupId>
 	<artifactId>proxask</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>proxask</name>
-	<description>Anonymous Q&amp;A and Chat App</description>
+	<name>confesso</name>
+	<description>ConfessO - Anonymous Q&amp;A and Confession Social Platform</description>
 	<url/>
 	<licenses>
 		<license/>
@@ -59,8 +59,8 @@
 			<optional>true</optional>
 		</dependency>
 		<dependency>
-			<groupId>com.mysql</groupId>
-			<artifactId>mysql-connector-j</artifactId>
+			<groupId>org.postgresql</groupId>
+			<artifactId>postgresql</artifactId>
 			<scope>runtime</scope>
 		</dependency>
 		<dependency>

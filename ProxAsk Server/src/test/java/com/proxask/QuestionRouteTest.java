@@ -48,7 +48,7 @@ class QuestionRouteTest {
     void testGetQuestionsByUsernameWithApiPrefix() throws Exception {
         QuestionDTO q = new QuestionDTO();
         q.setId("q-101");
-        q.setContent("How does ProxAsk work?");
+        q.setContent("How does ConfessO work?");
         q.setReceiverUsername("alex_creator");
 
         when(questionService.getQuestionsByUser("alex_creator")).thenReturn(List.of(q));
@@ -56,7 +56,7 @@ class QuestionRouteTest {
         mockMvc.perform(get("/api/ask/alex_creator"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.success").value(true))
-                .andExpect(jsonPath("$.data[0].content").value("How does ProxAsk work?"));
+                .andExpect(jsonPath("$.data[0].content").value("How does ConfessO work?"));
     }
 
     @Test

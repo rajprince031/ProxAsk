@@ -60,9 +60,9 @@ const ForgotPasswordPage = () => {
     <div className="px-auth">
       {/* Top Bar */}
       <div className="px-auth__topbar">
-        <Link to={isAuthenticated ? "/dashboard" : "/"} className="px-auth__brand" aria-label="ProxAsk Home">
-          <div className="px-auth__brand-badge font-mono">P</div>
-          <span className="px-auth__brand-name">Prox<span className="px-auth__brand-accent">Ask</span></span>
+        <Link to={isAuthenticated ? "/dashboard" : "/"} className="px-auth__brand" aria-label="ConfessO Home">
+          <div className="px-auth__brand-badge font-mono">C</div>
+          <span className="px-auth__brand-name">Confess<span className="px-auth__brand-accent">O</span></span>
         </Link>
 
         <button

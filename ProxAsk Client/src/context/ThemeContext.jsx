@@ -4,7 +4,7 @@ export const ThemeContext = createContext();
 
 export const ThemeProvider = ({ children }) => {
   const [theme, setTheme] = useState(() => {
-    const savedTheme = localStorage.getItem('proxask_theme');
+    const savedTheme = localStorage.getItem('confesso_theme') || localStorage.getItem('proxask_theme');
     if (savedTheme === 'light' || savedTheme === 'dark') {
       return savedTheme;
     }
@@ -17,7 +17,7 @@ export const ThemeProvider = ({ children }) => {
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('proxask_theme', theme);
+    localStorage.setItem('confesso_theme', theme);
   }, [theme]);
 
   const toggleTheme = () => {

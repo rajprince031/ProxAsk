@@ -46,7 +46,7 @@ describe('Full App Real Navigation Test', () => {
   it('navigates from Login to Signup when clicking Create one now', async () => {
     renderFullApp('/login');
 
-    expect(screen.getByRole('heading', { name: /sign in to proxask/i })).toBeDefined();
+    expect(screen.getByRole('heading', { name: /sign in to (confesso|proxask)/i })).toBeDefined();
 
     const createLink = screen.getByRole('link', { name: /create one now/i });
     fireEvent.click(createLink);
@@ -65,7 +65,7 @@ describe('Full App Real Navigation Test', () => {
     fireEvent.click(signInLink);
 
     await waitFor(() => {
-      expect(screen.getByRole('heading', { name: /sign in to proxask/i })).toBeDefined();
+      expect(screen.getByRole('heading', { name: /sign in to (confesso|proxask)/i })).toBeDefined();
     });
   });
 });

@@ -36,7 +36,7 @@ describe('Refresh Token Rotation & Dual Token Service', () => {
         refreshToken: 'raw-refresh-token-7days',
         sessionId: 'sess-uuid-123',
         username: 'alex_creator',
-        user: { username: 'alex_creator', email: 'alex@proxask.com' },
+        user: { username: 'alex_creator', email: 'alex@confesso.com' },
       },
     });
 

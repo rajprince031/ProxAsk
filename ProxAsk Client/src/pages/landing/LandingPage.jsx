@@ -42,9 +42,9 @@ const LandingPage = () => {
       {/* Top Navbar */}
       <header className="px-landing__header">
         <div className="px-landing__header-container">
-          <Link to="/" className="px-landing__brand">
-            <div className="px-landing__brand-badge font-mono">P</div>
-            <span className="px-landing__brand-name">Prox<span className="px-landing__brand-accent">Ask</span></span>
+          <Link to="/" className="px-landing__brand" aria-label="ConfessO Home">
+            <div className="px-landing__brand-badge font-mono">C</div>
+            <span className="px-landing__brand-name">Confess<span className="px-landing__brand-accent">O</span></span>
           </Link>
 
           <nav className="px-landing__nav">
@@ -110,7 +110,7 @@ const LandingPage = () => {
           </h1>
 
           <p className="px-landing__hero-subtitle">
-            ProxAsk gives you a personal space where friends, colleagues, and followers can ask you questions —
+            ConfessO gives you a personal space where friends, colleagues, and followers can ask you questions —
             anonymously or openly. Share your link, receive curious queries, and publish thoughtful answers.
           </p>
 
@@ -203,7 +203,7 @@ const LandingPage = () => {
             <Badge variant="teal" size="sm">Core Architecture</Badge>
             <h2 className="px-landing__section-title">Designed for Trust, Curated for Quality</h2>
             <p className="px-landing__section-desc">
-              Every detail in ProxAsk is built to balance genuine curiosity with sender security and recipient control.
+              Every detail in ConfessO is built to balance genuine curiosity with sender security and recipient control.
             </p>
           </div>
 
@@ -260,7 +260,7 @@ const LandingPage = () => {
         <div className="px-landing__section-container">
           <div className="px-landing__section-header">
             <Badge variant="orange" size="sm">Workflow</Badge>
-            <h2 className="px-landing__section-title">How ProxAsk Works</h2>
+            <h2 className="px-landing__section-title">How ConfessO Works</h2>
           </div>
 
           <div className="px-landing__steps-grid">
@@ -297,7 +297,7 @@ const LandingPage = () => {
           <div className="px-landing__cta-box">
             <h2 className="px-landing__cta-title">Ready for Honest Conversations?</h2>
             <p className="px-landing__cta-desc">
-              Join ProxAsk today. Start asking and receiving questions in seconds.
+              Join ConfessO today. Start asking and receiving questions in seconds.
             </p>
             <Button
               variant="primary"
@@ -315,8 +315,8 @@ const LandingPage = () => {
       <footer className="px-landing__footer">
         <div className="px-landing__footer-container">
           <div className="px-landing__footer-brand">
-            <span className="font-mono" style={{ color: 'var(--brand-orange)', fontWeight: 700 }}>PROXASK</span>
-            <p className="px-landing__footer-copy">© {new Date().getFullYear()} ProxAsk. All rights reserved.</p>
+            <span className="font-mono" style={{ color: 'var(--brand-orange)', fontWeight: 700 }}>CONFESSO</span>
+            <p className="px-landing__footer-copy">© {new Date().getFullYear()} ConfessO. All rights reserved.</p>
           </div>
           <div className="px-landing__footer-links">
             <Link to="/explore">Explore</Link>

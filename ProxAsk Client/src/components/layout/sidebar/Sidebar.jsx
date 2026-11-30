@@ -172,7 +172,7 @@ const Sidebar = ({ isMobileOpen, onCloseMobile }) => {
           ) : (
             !isCollapsed && (
               <div className="px-sidebar__guest-footer">
-                <span className="px-sidebar__guest-text font-mono">PROXASK NETWORK</span>
+                <span className="px-sidebar__guest-text font-mono">CONFESSO NETWORK</span>
                 <div className="px-sidebar__guest-actions">
                   <NavLink to="/login" className="px-btn px-btn--outline px-btn--sm" onClick={onCloseMobile}>
                     Log In

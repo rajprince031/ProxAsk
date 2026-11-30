@@ -15,6 +15,6 @@ public class DataInitializer implements CommandLineRunner {
 
     @Override
     public void run(String... args) {
-        log.info("ProxAsk initialized cleanly with zero dummy or seeded data.");
+        log.info("ConfessO initialized cleanly with zero dummy or seeded data.");
     }
 }

@@ -17,10 +17,10 @@ const NotFoundPage = () => {
     <div className="px-notfound" data-testid="not-found-page">
       {/* Top Header */}
       <header className="px-notfound__header">
-        <Link to={homeRoute} className="px-notfound__brand" aria-label="ProxAsk Home">
-          <div className="px-notfound__badge font-mono">P</div>
+        <Link to={homeRoute} className="px-notfound__brand" aria-label="ConfessO Home">
+          <div className="px-notfound__badge font-mono">C</div>
           <span className="px-notfound__name">
-            Prox<span className="px-notfound__accent">Ask</span>
+            Confess<span className="px-notfound__accent">O</span>
           </span>
         </Link>
 

@@ -72,7 +72,7 @@ export const AuthProvider = ({ children }) => {
   // Check for existing token on app load strictly once
   useEffect(() => {
     const checkAuthStatus = async () => {
-      const token = localStorage.getItem('proxask_token');
+      const token = localStorage.getItem('confesso_token') || localStorage.getItem('proxask_token');
       if (token) {
         try {
           const user = await authService.validateToken(token);
@@ -81,6 +81,8 @@ export const AuthProvider = ({ children }) => {
             payload: { user, token }
           });
         } catch {
+          localStorage.removeItem('confesso_token');
+          localStorage.removeItem('confesso_user');
           localStorage.removeItem('proxask_token');
           localStorage.removeItem('proxask_user');
           dispatch({ type: 'AUTH_FAILURE', payload: null });
@@ -100,6 +102,8 @@ export const AuthProvider = ({ children }) => {
       const { user, token } = response;
       
       // Store in localStorage
+      localStorage.setItem('confesso_token', token);
+      localStorage.setItem('confesso_user', JSON.stringify(user));
       localStorage.setItem('proxask_token', token);
       localStorage.setItem('proxask_user', JSON.stringify(user));
       
@@ -174,6 +178,8 @@ export const AuthProvider = ({ children }) => {
   }, []);
 
   const logout = useCallback(() => {
+    localStorage.removeItem('confesso_token');
+    localStorage.removeItem('confesso_user');
     localStorage.removeItem('proxask_token');
     localStorage.removeItem('proxask_user');
     dispatch({ type: 'LOGOUT' });

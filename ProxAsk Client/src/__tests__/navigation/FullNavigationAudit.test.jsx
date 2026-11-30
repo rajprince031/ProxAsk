@@ -99,7 +99,7 @@ const renderAppWithRoute = (initialRoute = '/', authContext = mockGuestAuth) => 
   );
 };
 
-describe('ProxAsk Full Navigation & Routing Audit (20 Verification Cases)', () => {
+describe('ConfessO Full Navigation & Routing Audit (20 Verification Cases)', () => {
   beforeEach(() => {
     vi.spyOn(api, 'get').mockImplementation((url) => {
       if (url === '/user/suggested') {
@@ -126,7 +126,7 @@ describe('ProxAsk Full Navigation & Routing Audit (20 Verification Cases)', () =
   // Case 1: Login -> Signup navigation via link
   it('1. navigates from Login to Signup via link immediately without reload', async () => {
     renderAppWithRoute('/login', mockGuestAuth);
-    expect(screen.getByRole('heading', { name: /sign in to proxask/i })).toBeDefined();
+    expect(screen.getByRole('heading', { name: /sign in to (confesso|proxask)/i })).toBeDefined();
 
     const createLink = screen.getByRole('link', { name: /create one now/i });
     fireEvent.click(createLink);
@@ -145,7 +145,7 @@ describe('ProxAsk Full Navigation & Routing Audit (20 Verification Cases)', () =
     fireEvent.click(signInLink);
 
     await waitFor(() => {
-      expect(screen.getByRole('heading', { name: /sign in to proxask/i })).toBeDefined();
+      expect(screen.getByRole('heading', { name: /sign in to (confesso|proxask)/i })).toBeDefined();
     });
   });
 
@@ -216,7 +216,7 @@ describe('ProxAsk Full Navigation & Routing Audit (20 Verification Cases)', () =
     const signInLink = screen.getByRole('link', { name: /sign in/i });
     fireEvent.click(signInLink);
     await waitFor(() => {
-      expect(screen.getByRole('heading', { name: /sign in to proxask/i })).toBeDefined();
+      expect(screen.getByRole('heading', { name: /sign in to (confesso|proxask)/i })).toBeDefined();
     });
   });
 
@@ -224,7 +224,7 @@ describe('ProxAsk Full Navigation & Routing Audit (20 Verification Cases)', () =
   it('10. App renders valid content on /login without blank screen', () => {
     const { container } = renderAppWithRoute('/login', mockGuestAuth);
     expect(container.querySelector('.px-auth')).not.toBeNull();
-    expect(screen.getByRole('heading', { name: /sign in to proxask/i })).toBeDefined();
+    expect(screen.getByRole('heading', { name: /sign in to (confesso|proxask)/i })).toBeDefined();
   });
 
   // Case 11: Direct navigation to unknown route -> renders NotFoundPage
@@ -342,13 +342,13 @@ describe('ProxAsk Full Navigation & Routing Audit (20 Verification Cases)', () =
   it('20. Protected routes redirect unauthenticated visitors to /login', async () => {
     const { unmount } = renderAppWithRoute('/dashboard', mockGuestAuth);
     await waitFor(() => {
-      expect(screen.getByRole('heading', { name: /sign in to proxask/i })).toBeDefined();
+      expect(screen.getByRole('heading', { name: /sign in to (confesso|proxask)/i })).toBeDefined();
     });
     unmount();
 
     renderAppWithRoute('/settings', mockGuestAuth);
     await waitFor(() => {
-      expect(screen.getByRole('heading', { name: /sign in to proxask/i })).toBeDefined();
+      expect(screen.getByRole('heading', { name: /sign in to (confesso|proxask)/i })).toBeDefined();
     });
   });
 });

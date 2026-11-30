@@ -155,7 +155,7 @@ const AskQuestionPage = () => {
               </div>
               <h1 className="px-ask__title">Ask a Question</h1>
               <p className="px-ask__subtitle">
-                Submit an inquiry to any user on ProxAsk. Choose whether to ask anonymously or openly.
+                Submit an inquiry to any user on ConfessO. Choose whether to ask anonymously or openly.
               </p>
             </div>
 

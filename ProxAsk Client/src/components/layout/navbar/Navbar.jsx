@@ -77,10 +77,10 @@ const Navbar = ({ onToggleMobileSidebar }) => {
             </button>
           )}
 
-          <Link to={homeRoute} className="px-navbar__brand">
-            <div className="px-navbar__brand-badge font-mono">P</div>
+          <Link to={homeRoute} className="px-navbar__brand" aria-label="ConfessO Home">
+            <div className="px-navbar__brand-badge font-mono">C</div>
             <span className="px-navbar__brand-name">
-              Prox<span className="px-navbar__brand-accent">Ask</span>
+              Confess<span className="px-navbar__brand-accent">O</span>
             </span>
           </Link>
         </div>

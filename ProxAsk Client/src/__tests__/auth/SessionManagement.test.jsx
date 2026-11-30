@@ -37,7 +37,7 @@ vi.mock('../../service/dialogService', () => ({
 const mockUser = {
   id: 'u123',
   username: 'alex_creator',
-  email: 'alex@proxask.com',
+  email: 'alex@confesso.com',
   firstName: 'Alex',
   lastName: 'Mercer',
   isVerified: true,

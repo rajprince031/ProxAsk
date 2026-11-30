@@ -22,7 +22,7 @@ const api = axios.create({
 // Add request interceptor to include auth token
 api.interceptors.request.use(
   (config) => {
-    const token = localStorage.getItem('proxask_token');
+    const token = localStorage.getItem('confesso_token') || localStorage.getItem('proxask_token');
     if (token) {
       config.headers.Authorization = `Bearer ${token}`;
     }
@@ -89,8 +89,10 @@ api.interceptors.response.use(
 
       const newToken = refreshRes.data?.authToken || refreshRes.data?.token;
       if (newToken) {
+        localStorage.setItem('confesso_token', newToken);
         localStorage.setItem('proxask_token', newToken);
         if (refreshRes.data.user) {
+          localStorage.setItem('confesso_user', JSON.stringify(refreshRes.data.user));
           localStorage.setItem('proxask_user', JSON.stringify(refreshRes.data.user));
         }
         api.defaults.headers.common.Authorization = `Bearer ${newToken}`;
@@ -102,6 +104,8 @@ api.interceptors.response.use(
       }
     } catch (refreshErr) {
       processQueue(refreshErr, null);
+      localStorage.removeItem('confesso_token');
+      localStorage.removeItem('confesso_user');
       localStorage.removeItem('proxask_token');
       localStorage.removeItem('proxask_user');
       return Promise.reject(refreshErr);
@@ -210,6 +214,8 @@ export const authService = {
     } catch {
       // ignore
     } finally {
+      localStorage.removeItem('confesso_token');
+      localStorage.removeItem('confesso_user');
       localStorage.removeItem('proxask_token');
       localStorage.removeItem('proxask_user');
     }

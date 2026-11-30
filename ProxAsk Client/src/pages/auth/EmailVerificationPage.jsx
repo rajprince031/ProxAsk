@@ -319,9 +319,9 @@ const EmailVerificationPage = () => {
     <div className="px-auth">
       {/* Top Bar */}
       <div className="px-auth__topbar">
-        <Link to={isAuthenticated ? "/dashboard" : "/"} className="px-auth__brand" aria-label="ProxAsk Home">
-          <div className="px-auth__brand-badge font-mono">P</div>
-          <span className="px-auth__brand-name">Prox<span className="px-auth__brand-accent">Ask</span></span>
+        <Link to={isAuthenticated ? "/dashboard" : "/"} className="px-auth__brand" aria-label="ConfessO Home">
+          <div className="px-auth__brand-badge font-mono">C</div>
+          <span className="px-auth__brand-name">Confess<span className="px-auth__brand-accent">O</span></span>
         </Link>
 
         <button
@@ -458,7 +458,7 @@ const EmailVerificationPage = () => {
 
             <h1 className="px-auth__title" style={{ marginTop: '12px' }}>Account Verified Successfully!</h1>
             <p className="px-auth__subtitle" style={{ maxWidth: '400px', margin: '8px auto 28px' }}>
-              Your email has been confirmed and your ProxAsk account is now fully active. You're ready to start exploring, asking, and answering.
+              Your email has been confirmed and your ConfessO account is now fully active. You're ready to start exploring, asking, and answering.
             </p>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', maxWidth: '340px', margin: '0 auto' }}>
